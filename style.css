@@ -1,0 +1,11 @@
+body{font-family:Segoe UI,Roboto,Arial; background:#0b1220; color:#e6eef6; margin:12px}
+h1{margin:0 0 8px 0; font-size:20px}
+.panel{background:#111827;padding:10px;border-radius:8px; width:900px; margin-bottom:8px; border:1px solid #233}
+.row{display:flex; gap:12px; align-items:center; margin:6px 0}
+.row label{flex:1; font-size:14px}
+.row.buttons{justify-content:flex-start}
+button{padding:6px 12px;border-radius:6px;border:none;background:#2f9;border-color:#2f9;color:#012;cursor:pointer}
+.hud{width:900px; display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
+#game{display:block;border:2px solid #223;border-radius:6px;background:#071022}
+#hpInfo span{margin-right:12px}
+.controls{font-size:13px; opacity:0.85}
